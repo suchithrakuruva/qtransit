@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: qtransit
+    runtime: docker
+    dockerfilePath: ./Dockerfile.backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: QTRANSIT_ENV
+        value: development
+      - key: QTRANSIT_DEMO_MODE
+        value: "true"
+      - key: QTRANSIT_JWT_SECRET
+        generateValue: true
+      - key: QTRANSIT_OTP_SECRET
+        generateValue: true
