@@ -1,0 +1,31 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Local Databases (use .env.example as template)
+.env
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Generated ML Model Artifacts (regenerated automatically on startup / /api/ml/train)
+backend/xgb_demand_model.joblib
+backend/xgb_demand_model.json
+backend/ml_model_state.json
+
+# Frontend Dependencies & Build Outputs
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

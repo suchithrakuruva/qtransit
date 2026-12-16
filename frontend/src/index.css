@@ -1,0 +1,109 @@
+@import "leaflet/dist/leaflet.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-[#070b14] text-slate-100 font-sans transition-colors duration-200;
+  }
+}
+
+.leaflet-container {
+  background: #0a101d;
+  font-family: inherit;
+}
+
+/* ============================================================================
+ * Light Dashboard Theme (.theme-light) — Deep Navy Ink + Teal/Blue + Clean White
+ * ========================================================================== */
+html.theme-light body {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+html.theme-light .bg-\[\#070b14\],
+html.theme-light .bg-slate-950 {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+html.theme-light .bg-\[\#0e1526\],
+html.theme-light .bg-\[\#0e1526\]\/95,
+html.theme-light .bg-\[\#0e1526\]\/90 {
+  background-color: #ffffff !important;
+}
+
+html.theme-light .bg-\[\#121c31\],
+html.theme-light .bg-\[\#121c31\]\/90 {
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+}
+
+html.theme-light .bg-\[\#0a101d\] {
+  background-color: #f8fafc !important;
+}
+
+html.theme-light .from-\[\#121c31\] {
+  --tw-gradient-from: #ffffff var(--tw-gradient-from-position) !important;
+}
+
+html.theme-light .to-\[\#0f2233\],
+html.theme-light .to-\[\#0e1526\] {
+  --tw-gradient-to: #f0fdfa var(--tw-gradient-to-position) !important;
+}
+
+html.theme-light .border-slate-800,
+html.theme-light .border-slate-800\/80,
+html.theme-light .border-slate-800\/70,
+html.theme-light .border-slate-800\/60,
+html.theme-light .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+html.theme-light .text-slate-100,
+html.theme-light .text-slate-200,
+html.theme-light .text-white {
+  color: #0f172a !important;
+}
+
+/* Preserve white text on saturated solid CTA buttons in Light Mode */
+html.theme-light .bg-sky-500,
+html.theme-light .bg-sky-600,
+html.theme-light .bg-teal-500,
+html.theme-light .bg-teal-600,
+html.theme-light .bg-rose-600,
+html.theme-light .bg-emerald-600,
+html.theme-light .bg-gradient-to-br.from-sky-500,
+html.theme-light .bg-gradient-to-r.from-sky-500 {
+  color: #ffffff !important;
+}
+
+html.theme-light .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.theme-light .text-slate-400,
+html.theme-light .text-slate-500 {
+  color: #475569 !important;
+}
+
+html.theme-light .hover\:bg-slate-800\/60:hover,
+html.theme-light .hover\:bg-slate-800\/40:hover {
+  background-color: #e2e8f0 !important;
+}
+
+html.theme-light input,
+html.theme-light select,
+html.theme-light textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.theme-light .leaflet-container {
+  background: #e2e8f0 !important;
+}
